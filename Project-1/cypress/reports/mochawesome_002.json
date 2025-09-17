@@ -1,0 +1,106 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2023-03-22T00:07:30.041Z",
+    "end": "2023-03-22T00:07:34.363Z",
+    "duration": 4322,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "dfcde80f-dc33-4801-b8b9-83d88074fe86",
+      "title": "",
+      "fullFile": "cypress\\e2e\\pomDemo.cy.js",
+      "file": "cypress\\e2e\\pomDemo.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "15d7685c-7210-40a0-b130-916761d5906e",
+          "title": "demo test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "test 1",
+              "fullTitle": "demo test test 1",
+              "timedOut": null,
+              "duration": 1167,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "loginPage.navigate(_loginData.url);\nloginPage.login(_loginData.loginCredentails.userName, _loginData.loginCredentails.password);",
+              "err": {},
+              "uuid": "1a907de5-5772-4a0c-ba10-762535606869",
+              "parentUUID": "15d7685c-7210-40a0-b130-916761d5906e",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "1a907de5-5772-4a0c-ba10-762535606869"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1167,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.0.1"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "charts": true,
+        "overwrite": false,
+        "html": false,
+        "json": true,
+        "reportDir": "cypress/reports"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

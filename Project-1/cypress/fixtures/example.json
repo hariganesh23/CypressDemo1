@@ -1,0 +1,11 @@
+{
+  "name": "Using fixtures to represent data",
+  "email": "hello@cypress.io",
+  "body": "Fixtures are a great way to mock data for responses to routes",
+  "url": "https://opensource-demo.orangehrmlive.com/",
+  "userName": "Admin",
+  "password": "admin123",
+   "menuOptions" :[{ "option1":"Admin"}]
+
+
+}
